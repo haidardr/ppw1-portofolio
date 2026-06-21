@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perbandingan Bilangan</title>
+</head>
+
+<body>
+    <h1>Perbandingan Dua Bilangan</h1>
+    <p>Refresh halaman untuk mengulang input.</p>
+
+    <script>
+        // Meminta input dari user dan mengubahnya menjadi angka (Float)
+        let bil1 = parseFloat(prompt("Masukkan Bilangan Ke-1:"));
+        let bil2 = parseFloat(prompt("Masukkan Bilangan Ke-2:"));
+
+        // Validasi apakah input benar-benar angka
+        if (isNaN(bil1) || isNaN(bil2)) {
+            document.write("<h3>Input yang Anda masukkan bukan angka yang valid!</h3>");
+        } else {
+            // Cek kondisi perbandingan
+            if (bil1 > bil2) {
+                document.write("<h3>HASIL: BILANGAN KE-1 LEBIH BESAR DARI BILANGAN KE-2</h3>");
+            } else if (bil1 < bil2) {
+                document.write("<h3>HASIL: BILANGAN KE-1 LEBIH KECIL DARI BILANGAN KE-2</h3>");
+            } else {
+                document.write("<h3>HASIL: BILANGAN KE-1 SAMA DENGAN BILANGAN KE-2</h3>");
+            }
+        }
+    </script>
+</body>
+
+</html>

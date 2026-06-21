@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Output JavaScript</title>
+</head>
+
+<body>
+
+    <h1>Menampilkan Output JavaScript</h1>
+    <hr>
+
+    <div id="output-box" style="padding: 10px; background-color: #f0f0f0; border: 1px solid #ccc; margin-bottom: 10px;">
+        Teks awal ini akan digantikan oleh innerHTML.
+    </div>
+
+    <script>
+        // 1. Menggunakan alert() - Memunculkan dialog box
+        alert("1. Ini adalah output menggunakan fungsi alert()");
+
+        // 2. Menggunakan console.log() - Silahkan cek di Inspect Element -> Console browser
+        console.log("2. Ini adalah output yang dikirim ke console.log()");
+
+        // 3. Menggunakan innerHTML - Mengubah konten di dalam elemen HTML berdasarkan ID
+        document.getElementById("output-box").innerHTML = "<strong>3. Ini adalah output menggunakan innerHTML!</strong> Konten berhasil diubah.";
+
+        // 4. Menggunakan document.write() - Menulis langsung ke dokumen HTML
+        // Catatan: Jika digunakan setelah halaman selesai loading, ini bisa menghapus seluruh HTML yang ada.
+        document.write("<p>4. Ini adalah output yang ditulis menggunakan fungsi document.write() di akhir dokumen.</p>");
+    </script>
+</body>
+
+</html>

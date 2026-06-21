@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemanggilan JavaScript</title>
+
+    <script>
+        function kodeEmbed() {
+            alert("Halo! Ini muncul dari JavaScript yang di-embed (internal).");
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>Eksperimen Pemanggilan JavaScript</h1>
+    <hr>
+
+    <button onclick="kodeEmbed()">Jalankan Embed Script</button>
+
+    <button onclick="alert('Halo! Ini muncul langsung dari Inline JavaScript.')">Jalankan Inline Script</button>
+
+    <button onclick="kodeEksternal()">Jalankan Eksternal Script</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

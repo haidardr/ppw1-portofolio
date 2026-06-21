@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-secondary d-flex align-items-center" style="height: 100vh;">
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-4">
+                <div class="card shadow">
+                    <div class="card-header bg-dark text-white text-center">
+                        <h4>Kalkulator Sederhana</h4>
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <input type="number" id="angka1" class="form-control" placeholder="Angka Pertama">
+                        </div>
+                        <div class="mb-3">
+                            <input type="number" id="angka2" class="form-control" placeholder="Angka Kedua">
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-4">
+                            <button onclick="hitung('+')" class="btn btn-primary px-3">+</button>
+                            <button onclick="hitung('-')" class="btn btn-primary px-3">-</button>
+                            <button onclick="hitung('*')" class="btn btn-primary px-3">×</button>
+                            <button onclick="hitung('/')" class="btn btn-primary px-3">÷</button>
+                            <button onclick="bersihkan()" class="btn btn-danger px-3">C</button>
+                        </div>
+
+                        <div class="p-3 bg-light border text-center rounded">
+                            <span class="text-muted d-block small">Hasil:</span>
+                            <h2 id="hasil-kalkulasi" class="mb-0">0</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function hitung(operator) {
+            // Mengambil nilai input
+            let a1 = parseFloat(document.getElementById("angka1").value);
+            let a2 = parseFloat(document.getElementById("angka2").value);
+            let komponenHasil = document.getElementById("hasil-kalkulasi");
+
+            // Validasi jika input kosong
+            if (isNaN(a1) || isNaN(a2)) {
+                alert("Silahkan masukkan kedua angka terlebih dahulu!");
+                return;
+            }
+
+            let hasil = 0;
+
+            // Logika perhitungan berdasarkan operator
+            switch (operator) {
+                case '+':
+                    hasil = a1 + a2;
+                    break;
+                case '-':
+                    hasil = a1 - a2;
+                    break;
+                case '*':
+                    hasil = a1 * a2;
+                    break;
+                case '/':
+                    if (a2 === 0) {
+                        alert("Kesalahan: Tidak dapat membagi dengan angka 0!");
+                        return;
+                    }
+                    hasil = a1 / a2;
+                    break;
+            }
+
+            // Tampilkan hasil ke layar
+            komponenHasil.innerText = hasil;
+        }
+
+        // Fungsi tombol 'C' untuk mereset inputan
+        function bersihkan() {
+            document.getElementById("angka1").value = "";
+            document.getElementById("angka2").value = "";
+            document.getElementById("hasil-kalkulasi").innerText = "0";
+        }
+    </script>
+</body>
+
+</html>

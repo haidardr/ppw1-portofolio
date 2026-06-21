@@ -1,0 +1,426 @@
+@font-face {
+  font-family: 'Monthoers';
+  src: url('fonts/Monthoers.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
+body {
+  font-family: 'Playfair Display', serif;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Raleway', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #222;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: #f2ecd4;
+  padding: 15px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 45px;
+}
+
+.nav-menu {
+  /* font-family: 'playfair display', serif; */
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-menu li {
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'playfair display', serif;
+  color: #603316;
+  text-transform: uppercase;
+}
+
+.nav-menu .active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* HERO */
+
+.hero {
+  background: #0d0d0d;
+  color: white;
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  bottom: -80px;
+  left: -80px;
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, rgba(74, 120, 30, 0.55) 0%, transparent 70%);
+  border-radius: 50%;
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -80px;
+  right: -80px;
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, rgba(74, 120, 30, 0.55) 0%, transparent 70%);
+  border-radius: 50%;
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-title h3 {
+  color: #7a9b42;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.hero-text p {
+  margin-bottom: 20px;
+  color: #ffffff;
+  -webkit-text-fill-color: #ffffff;
+  background-image: none;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* PILAR */
+
+.pilar {
+  background: #7f7f7f;
+  padding: 80px 0;
+}
+
+.pilar-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Stack teks vertikal */
+.pilar-title-stack {
+  display: flex;
+  position: relative;
+  left: -100px;
+  gap: 25px;
+  flex-shrink: 0;
+}
+
+.pilar-word {
+  padding: 16px 20px;
+  border-radius: 6px;
+  border: 1px solid #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pilar-word span {
+  color: #1a1a1a;
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1.2;
+  text-align: center;
+  font-family: 'Monthoers', serif;
+  text-transform: lowercase;
+}
+
+/* Grid foto */
+.pilar-photos {
+  display: flex;
+  gap: 16px;
+  flex: 1;
+}
+
+.pilar-photo-card {
+  position: relative;
+  flex: 1;
+}
+
+.pilar-photo-card img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  display: block;
+}
+
+.pilar-label {
+  border: 1px solid #000000;
+  position: absolute;
+  top: -28px;
+  left: 0;
+  background: #c0614a;
+  color: rgb(0, 0, 0);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  padding: 4px 10px;
+  z-index: 1;
+}
+
+/* warna label per card */
+.pilar-photo-card:nth-child(1) .pilar-label {
+  background: #c0614a;
+}
+.pilar-photo-card:nth-child(2) .pilar-label {
+  background: #d4a843;
+}
+.pilar-photo-card:nth-child(3) .pilar-label {
+  background: #8a9a5b;
+}
+
+/* MILESTONE */
+
+.milestone {
+  padding: 80px 0;
+  text-align: center;
+}
+.milestone h2 {
+  text-align: center;
+  font-family: 'Monthoers', serif;
+  font-size: 50px;
+}
+.timeline {
+  margin-top: 4px;
+}
+
+.years {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.years li {
+  font-family: 'Monthoers', serif;
+  text-align: center;
+  color: #aaa;
+  cursor: pointer;
+}
+
+.years .active {
+  color: #000;
+  font-weight: bold;
+}
+
+.timeline-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.timeline-item img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+.timeline-text {
+  text-align: justify;
+}
+
+.timeline-text h3 {
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #fff;
+  color: #222;
+  padding: 60px 0 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 1.2fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-heading {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #222;
+}
+
+.footer-logo-text {
+  color: #4a2c1e;
+  font-family: 'Monthoers', serif;
+  font-size: large;
+}
+
+.footer-logo-text strong {
+  color: #7a9b42;
+  font-family: 'Monthoers', serif;
+}
+
+/* Foto kantor */
+.footer-kantor-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Address box */
+.footer-address-box {
+  border: 1.5px solid #222;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.address-content {
+  padding: 10px 14px;
+  text-align: center;
+}
+
+.footer-address-title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+  font-family: 'Monthoers', serif;
+}
+
+.footer-address-title strong {
+  color: #7a9b42;
+  font-family: 'Monthoers', serif;
+}
+.footer-address-sub {
+  font-size: 12px;
+  color: #444;
+}
+
+.address-label {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Nav links */
+.footer-nav {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-nav li {
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+}
+
+.footer-nav li:hover {
+  color: #000;
+}
+
+/* Social icons */
+.footer-socials {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+/* Contact cards */
+.footer-contact-card {
+  border: 1.5px solid #222;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.contact-number {
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.contact-label {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Footer bottom */
+.footer-bottom {
+  margin-top: 50px;
+  padding: 16px 0;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-size: 11px;
+  color: #666;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}

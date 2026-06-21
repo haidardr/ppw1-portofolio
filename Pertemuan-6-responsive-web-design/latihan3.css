@@ -1,0 +1,11 @@
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  align-items: center;
+}
+@media (max-width: 768px) {
+  nav ul {
+    gap: 10px;
+  }
+}

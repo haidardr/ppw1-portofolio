@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Task</title>
+
+    <style>
+        :root {
+            --bg: #f0f2f8;
+            --text: #2d3748;
+            --card-bg: #ffffff;
+            --nav-bg: #1a202c;
+            --text: #2d3748;
+        }
+
+
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            padding: 40px;
+        }
+
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 2s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .button {
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .button-1 {
+            background: var(--card-bg);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            color: var(--text);
+        }
+
+        .button-1:hover {
+            background: var(--nav-bg);
+            color: white;
+        }
+
+        .button-2 {
+            background: var(--card-bg);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            color: var(--text);
+        }
+
+        .button-2:hover {
+            transform: scale(1.1);
+        }
+
+        .button-3 {
+            background: var(--card-bg);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            color: var(--text);
+        }
+
+        .button-3:hover {
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .loader-column {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid var(--text);
+            border-top: 5px solid var(--card-bg);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .dot-bounce {
+            display: flex;
+            gap: 8px;
+        }
+
+        .dot-bounce div {
+            width: 12px;
+            height: 12px;
+            background: var(--text);
+            border-radius: 50%;
+            animation: bounce 1s infinite alternate;
+        }
+
+        .dot-bounce div:nth-child(2) {
+            animation-delay: 0.5s;
+        }
+
+        .dot-bounce div:nth-child(3) {
+            animation-delay: 1s;
+        }
+
+        @keyframes bounce {
+            to {
+                transform: translateY(-30px);
+                opacity: 0.6;
+            }
+        }
+
+        .card {
+            width: 200px;
+            height: 120px;
+            background: var(--card-bg);
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .card:hover {
+            transform: rotateY(360deg);
+            transition: all 3s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 class="fade-in">Welcome</h1>
+
+    <div class="buttons">
+        <button class="button button-1">Hover Color</button>
+        <button class="button button-2">Hover Scale</button>
+        <button class="button button-3">Hover Shadow</button>
+    </div>
+    <div class="loader-column">
+        <div class="spinner"></div>
+        <div></div>
+        <div class="dot-bounce">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+    <div class="card">
+        Hover Me!
+    </div>
+
+</body>
+
+</html>

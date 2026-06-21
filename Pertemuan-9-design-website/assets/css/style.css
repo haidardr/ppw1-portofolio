@@ -1,0 +1,510 @@
+@font-face {
+  font-family: 'Monthoers';
+  src: url('fonts/Monthoers.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
+.porto {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.porto .frame {
+  display: inline-flex;
+  align-items: center;
+  gap: 45px;
+  position: absolute;
+  top: 914px;
+  left: calc(50% - 569px);
+}
+
+.porto .KANTOR {
+  position: relative;
+  width: 301px;
+  height: 76px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  border: 1px solid;
+  border-color: #000000;
+}
+
+.porto .rectangle {
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  top: 50%;
+  left: 0;
+  background-color: #000000;
+}
+
+.porto .text-wrapper {
+  position: absolute;
+  height: 26.32%;
+  top: 61.84%;
+  left: calc(50% - 130px);
+  font-family: 'Arimo-Regular', Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 10px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.porto .group {
+  position: absolute;
+  top: calc(50% - 27px);
+  left: 90px;
+  width: 126px;
+  height: 21px;
+  display: flex;
+  gap: 6px;
+}
+
+.porto .k-okopi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+  height: 20px;
+  width: 47px;
+  align-self: center;
+  font-family: 'Swistblnk Monthoers-Regular', Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0.6px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.porto .span {
+  color: #4a2c1e;
+  letter-spacing: 0.12px;
+}
+
+.porto .text-wrapper-2 {
+  color: #7a9b42;
+  letter-spacing: 0.12px;
+}
+
+.porto .div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 69px;
+  height: 20px;
+  font-family: 'Swistblnk Monthoers-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 14px;
+  text-align: center;
+  letter-spacing: 2px;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.porto .KATA-BAWAH {
+  position: relative;
+  width: 381px;
+  height: 24px;
+}
+
+.porto .text-wrapper-3 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Raleway-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 10px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.porto .text-wrapper-4 {
+  position: absolute;
+  top: 0;
+  left: 171px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Raleway-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 10px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.porto .text-wrapper-5 {
+  position: absolute;
+  top: 0;
+  left: 312px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Raleway-Regular', Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 10px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.porto .frame-2 {
+  display: flex;
+  flex-direction: column;
+  width: 365px;
+  align-items: flex-start;
+  gap: 15px;
+  position: relative;
+}
+
+.porto .TETAP-TERHUBUNG {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: 'Raleway-SemiBold', Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0.6px;
+  line-height: 24px;
+}
+
+.porto .text-wrapper-6 {
+  font-weight: 600;
+  color: #000000;
+  letter-spacing: 0.12px;
+}
+
+.porto .text-wrapper-7 {
+  font-family: 'Arimo-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0.1px;
+}
+
+.porto .text-wrapper-8 {
+  font-family: 'Swistblnk Monthoers-Regular', Helvetica;
+  color: #4a2c1e;
+  font-size: 24px;
+  letter-spacing: 0.14px;
+}
+
+.porto .text-wrapper-9 {
+  font-family: 'Swistblnk Monthoers-Regular', Helvetica;
+  color: #7a9b42;
+  font-size: 24px;
+  letter-spacing: 0.14px;
+}
+
+.porto .frame-3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.porto .img {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  aspect-ratio: 1;
+}
+
+.porto .rectangle-2 {
+  position: absolute;
+  top: 2px;
+  left: 1px;
+  width: 48px;
+  height: 48px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  aspect-ratio: 1;
+}
+
+.porto .fb {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50px;
+  height: 50px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.porto .group-2 {
+  position: absolute;
+  top: 627px;
+  left: 330px;
+  width: 473px;
+  height: 159px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.porto .kata-kata {
+  width: 469px;
+  height: 30px;
+  font-family: 'Raleway-Bold', Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 28px;
+  letter-spacing: 0;
+  line-height: 30px;
+}
+
+.porto .p {
+  width: 469px;
+  height: 120px;
+  font-family: 'Raleway-Medium', Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 24px;
+}
+
+.porto .group-3 {
+  position: absolute;
+  top: 485px;
+  left: 889px;
+  width: 251px;
+  height: 347px;
+}
+
+.porto .foto-profil {
+  position: absolute;
+  top: 13px;
+  left: 0;
+  width: 251px;
+  height: 335px;
+  aspect-ratio: 0.75;
+  object-fit: cover;
+}
+
+.porto .line {
+  top: 12px;
+  left: 0;
+  position: absolute;
+  width: 1px;
+  height: 244px;
+  object-fit: cover;
+}
+
+.porto .line-2 {
+  top: 0;
+  left: 250px;
+  position: absolute;
+  width: 1px;
+  height: 244px;
+  object-fit: cover;
+}
+
+.porto .PILAR {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 1440px;
+  height: 435px;
+}
+
+.porto .header {
+  position: absolute;
+  top: 3px;
+  left: 0;
+  width: 1440px;
+  height: 57px;
+  display: flex;
+  justify-content: space-between;
+  background-color: #f2ecd4;
+  box-shadow:
+    2px 7px 12px #939da240,
+    2px -7px 12px #939da240;
+  overflow-y: scroll;
+}
+
+.porto .header::-webkit-scrollbar {
+  width: 0;
+  display: none;
+}
+
+.porto .frame-4 {
+  height: 51px;
+  width: 53px;
+  align-self: center;
+  margin-left: 147px;
+  aspect-ratio: 1.05;
+  object-fit: cover;
+}
+
+.porto .frame-5 {
+  display: inline-flex;
+  align-self: flex-end;
+  width: 579px;
+  height: 57px;
+  position: relative;
+  align-items: center;
+  padding: 0px 25px;
+}
+
+.porto .seduhan {
+  display: flex;
+  flex-direction: column;
+  width: 96px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  align-self: stretch;
+}
+
+.porto .HEADER {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  font-family: 'Playfair Display-Regular', Helvetica;
+  font-weight: 400;
+  color: #603316;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0.6px;
+  line-height: 15.9px;
+  white-space: nowrap;
+}
+
+.porto .cerita {
+  display: flex;
+  flex-direction: column;
+  width: 113px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  align-self: stretch;
+}
+
+.porto .HEADER-2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  font-family: 'Playfair Display-Bold', Helvetica;
+  font-weight: 700;
+  color: #603316;
+  font-size: 12px;
+  text-align: center;
+  letter-spacing: 0.6px;
+  line-height: 15.9px;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.porto .ruang {
+  display: flex;
+  flex-direction: column;
+  width: 88px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  align-self: stretch;
+}
+
+.porto .jurnal {
+  display: flex;
+  flex-direction: column;
+  width: 101px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  align-self: stretch;
+}
+
+.porto .arsip {
+  display: flex;
+  flex-direction: column;
+  width: 131px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+  align-self: stretch;
+}
+/* Original CSS code should be injected above */
+
+.porto {
+  min-width: 100%;
+  overflow-x: auto;
+}
+
+.porto .frame-3 > a {
+  display: inline-flex;
+}
+
+.porto .frame-3 > a:focus-visible {
+  outline: 2px solid #4a90e2;
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.porto .header > a:focus-visible {
+  outline: 2px solid #4a90e2;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.porto .frame-5 > a:focus-visible {
+  outline: 2px solid #4a90e2;
+  outline-offset: -2px;
+}
+
+.porto .frame-3 .img {
+  display: block;
+}
+
+.porto .frame-3 span.img {
+  display: block;
+}
+
+.porto .group-2 .kata-kata {
+  margin: 0;
+}
+
+.porto .group-2 .p {
+  margin: 0;
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <title>Form Data Pengguna</title>
+    <img
+        src="https://trpl.sv.ugm.ac.id/wp-content/uploads/sites/1382/2026/02/Picture1-Maritza-Angelina-Az-Zahra.jpg"><br>
+    <h2>Form Data Pengguna</h2>
+    <form action="" method="post">
+        <fieldset>
+            <legend>Data Diri</legend>
+            Nama:
+            <input type="text" name="nama" required><br>
+            NIM:
+            <input type="text" name="nim" required><br>
+            Kelas:
+            <input type="radio" name="kelas" value="A1"> A1
+            <input type="radio" name="kelas" value="A2"> A2
+            <input type="radio" name="kelas" value="B1"> B1
+            <input type="radio" name="kelas" value="B2"> B2
+            <br>
+            Kota Asal:
+            <input type="text" name="kota" list="daftar_kota"><br>
+            <datalist id="daftar_kota">
+                <option value="Yogyakarta">
+                <option value="Jakarta">
+                <option value="Surabaya">
+                <option value="Bandung">
+                <option value="Semarang">
+            </datalist>
+        </fieldset><br>
+        <fieldset>
+            <legend>Data Akademik</legend>
+            Mata Kuliah:
+            <select name="matkul" id="matkul">
+                <optgroup label="Matkul Praktikum">
+                    <option value="PBD">PBD</option>
+                    <option value="PPW">PPW</option>
+                    <option value="PSD">PSD</option>
+                    <option value="PPBO">PPBO</option>
+                </optgroup>
+                <optgroup label="Matkul Teori">
+                    <option value="PBO">PBO</option>
+                    <option value="ANV">ANV</option>
+                    <option value="ENG">ENG</option>
+                    <option value="STAT">STAT</option>
+                </optgroup>
+            </select>
+            <br>
+            Bahasa Pemrograman yang Dikuasai: <br>
+            <input type="checkbox" name="html" value="HTML"> HTML
+            <input type="checkbox" name="php" value="PHP"> PHP
+            <input type="checkbox" name="js" value="JS"> JS
+            <br>
+        </fieldset><br>
+        <fieldset>
+            Angka 1: <input type="number" name="angka1" id="angka1">
+            + Angka 2: <input type="number" name="angka2" id="angka2">
+            = Hasil: <output name="hasil" for="angka1 angka2"></output>
+            <script>
+                document.getElementById('angka1').addEventListener('input', hitung);
+                document.getElementById('angka2').addEventListener('input', hitung);
+                function hitung() {
+                    var a = parseFloat(document.getElementById('angka1').value) || 0;
+                    var b = parseFloat(document.getElementById('angka2').value) || 0;
+                    document.querySelector('output').value = a + b;
+                }
+            </script>
+        </fieldset>
+        <br>
+        <textarea name="message" cols="30">Kritik dan Saran</textarea><br>
+        <button type="button" onclick="alert('Terima Kasih!')">Pencet di sini</button><br><br>
+        Gambar sejajar dengan
+        <img src="https://trpl.sv.ugm.ac.id/wp-content/uploads/sites/1382/2025/05/Screenshot-2025-11-25-203245-825x383.png"
+            height="100" align="top">Bagian Atas Teks<br>
+        <hr>
+        Gambar sejajar dengan
+        <img src="https://trpl.sv.ugm.ac.id/wp-content/uploads/sites/1382/2025/05/Screenshot-2025-11-25-203245-825x383.png"
+            height="100" align="middle">Bagian Tengah Teks<br>
+        <hr>
+        Gambar sejajar dengan
+        <img src="https://trpl.sv.ugm.ac.id/wp-content/uploads/sites/1382/2025/05/Screenshot-2025-11-25-203245-825x383.png"
+            height="100" align="bottom">Bagian Bawah Teks<br><br>
+        Formulir ini dibuat oleh: <input type="text" name="pembuat" value="Haidar Daffa Rasyiqin" readonly>
+        <br><br>
+        <input type="submit" value="Kirim">
+        <input type="reset" value="Reset">
+    </form>
+    <br>
+    <fieldset>
+        <legend>Perbedaan Disabled dan Readonly</legend>
+        Readonly (data terkirim, tidak bisa diedit):
+        <input type="text" value="Contoh Readonly" readonly><br>
+        Disabled (data tidak terkirim, tidak bisa diedit):
+        <input type="text" value="Contoh Disabled" disabled>
+    </fieldset>
+</body>
+</html>
+
+
+
+

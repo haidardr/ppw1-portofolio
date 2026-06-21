@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <title>Latihan 8</title>
+    <h2>Atribut</h2>
+    <form action="latihan1_forms.html">
+        Form action <br>
+        Nama:
+        <input type="text" name="nama"><br>
+        NIM:
+        <input type="text" name="nim"><br>
+        <input type="submit" value="Submit">
+        <input type="submit" formaction="latihan1_forms.html" value="Submit as Admin"><br><br>
+    </form>
+
+    <form action="latihan1_forms.html" method="post">
+        Form Method <br>
+        Nama:
+        <input type="text" name="nama"><br>
+        <input type="submit" value="Submit">
+        <input type="submit" formenctype="multipart/form-data" value="Submit as Multipart/form-data"><br><br>
+    </form>
+
+    <form action="latihan1_forms.html" method="get">
+        Nama:
+        <input type="text" name="nama"><br>
+        NIM:
+        <input type="text" name="nim"><br>
+        <input type="submit" value="Submit using GET">
+        <input type="submit" formmethod="post" value="Submit using POST">
+    </form>
+</body>
+
+</html>
+

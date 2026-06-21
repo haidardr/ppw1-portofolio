@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+  <title>Form Data Pengguna</title>
+  <h2>Form Data Pengguna</h2>
+  <form>
+    Nama:
+    <input type="text" name="nama" required><br>
+    NIM:
+    <input type="text" name="nim" required><br>
+
+    Kelas:
+    <input type="radio" name="A1"> A1
+    <input type="radio" name="A2"> A2
+    <input type="radio" name="B1"> B1
+    <input type="radio" name="B2"> B2
+    <br>
+
+    Mata Kuliah:
+    <select name="matkul" id="matkul">
+      <optgroup label="Matkul Praktikum">
+        <option value="PBD">PBD</option>
+        <option value="PPW">PPW</option>
+        <option value="PSD">PSD</option>
+        <option value="PPBO">PPBO</option>
+      </optgroup>
+      <optgroup label="Matkul Teori">
+        <option value="PBO">PBO</option>
+        <option value="ANV">ANV</option>
+        <option value="ENG">ENG</option>
+        <option value="STAT">STAT</option>
+      </optgroup>
+    </select>
+    <br>
+
+    Bahasa Pemrograman yang Dikuasai: <br>
+    <input type="checkbox"> HTML
+    <input type="checkbox"> PHP
+    <input type="checkbox"> JS
+    <br>
+
+    <input type="submit" value="Kirim">
+    <input type="reset" value="Reset"><br><br>
+
+    <img src="https://trpl.sv.ugm.ac.id/wp-content/uploads/sites/1382/2026/02/Picture1-Maritza-Angelina-Az-Zahra.jpg"
+      height="100"><br>
+    <textarea name="message" cols="30">Kritik dan Saran</textarea><br>
+    <button type="button" onclick="alert('Terima Kasih!')">Pencet di sini</button><br><br>
+
+    Gambar sejajar dengan
+    <img src="https://trpl.sv.ugm.ac.id/wp-content/uploads/sites/1382/2025/05/Screenshot-2025-11-25-203245-825x383.png"
+      height="100" align="top">Bagian Atas Teks<br>
+    <hr>
+    Gambar sejajar dengan
+    <img src="https://trpl.sv.ugm.ac.id/wp-content/uploads/sites/1382/2025/05/Screenshot-2025-11-25-203245-825x383.png"
+      height="100" align="middle">Bagian Tengah Teks<br>
+    <hr>
+    Gambar sejajar dengan
+    <img src="https://trpl.sv.ugm.ac.id/wp-content/uploads/sites/1382/2025/05/Screenshot-2025-11-25-203245-825x383.png"
+      height="100" align="bottom">Bagian Bawah Teks<br><br>
+    Formulir ini dibuat oleh: <input type="text" name="nama" value="Haidar Daffa Rasyiqin" readonly>
+
+
+  </form>
+</body>
+
+</html>
